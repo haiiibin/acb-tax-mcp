@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "acb-tax-mcp"
-version = "0.5.0"
+version = "0.5.1"
 description = "MCP server for Canadian adjusted cost base (ACB) and capital gains: average-cost tracking, per-disposition gains, and superficial-loss detection for LLM agents."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -46,6 +46,8 @@ dev = ["pytest>=8.0", "ruff>=0.5"]
 acb-tax-mcp = "acb_tax_mcp.server:main"
 
 [project.urls]
+"Interactive demo" = "https://haiiibin.github.io/lab/#cost"
+"Author website" = "https://haiiibin.github.io/"
 Homepage = "https://github.com/haiiibin/acb-tax-mcp"
 Repository = "https://github.com/haiiibin/acb-tax-mcp"
 Issues = "https://github.com/haiiibin/acb-tax-mcp/issues"

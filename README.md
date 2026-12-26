@@ -9,7 +9,7 @@
 [![Glama](https://glama.ai/mcp/servers/haiiibin/acb-tax-mcp/badges/score.svg)](https://glama.ai/mcp/servers/haiiibin/acb-tax-mcp)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.haiiibin%2Facb--tax--mcp-6d4aff)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.haiiibin/acb-tax-mcp&version=latest)
 [![Listed in awesome-mcp-servers](https://img.shields.io/badge/awesome--mcp--servers-listed-8A2BE2)](https://github.com/punkpeye/awesome-mcp-servers)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/haiiibin/acb-tax-mcp/blob/main/LICENSE)
 
 > An [MCP](https://modelcontextprotocol.io) server that computes Canadian **adjusted cost base (ACB)** and **capital gains** from your trade history: average-cost tracking, per-disposition gains, and **superficial-loss** detection, returned as structured JSON.
 
@@ -21,7 +21,9 @@ Ask your assistant *"what are my capital gains for 2024?"* or *"did I trigger an
 
 Change the size of a second purchase in a simplified example. Runs in the browser without an install.
 
-![acb-tax-mcp demo: one prompt cleans a broker export, reports 2025 capital gains and flags a superficial loss](docs/demo.gif)
+Built by [Allen Yu](https://haiiibin.github.io/).
+
+![acb-tax-mcp demo: one prompt cleans a broker export, reports 2025 capital gains and flags a superficial loss](https://raw.githubusercontent.com/haiiibin/acb-tax-mcp/main/docs/demo.gif)
 
 Works with **Claude Desktop**, **Claude Code**, **Cursor**, or any MCP-compatible client.
 
@@ -105,7 +107,7 @@ Give the tools a list of transactions (or a path to a `.csv` / `.json` file).
 
 CSV uses the same column names as a header row. If your broker's export uses different headers ("Trade Date", "Activity Type", "Symbol", "Quantity"...), run it through `normalize_broker_csv` first.
 
-Want something to try immediately? [`examples/sample_trades.csv`](examples/sample_trades.csv) is a ready-made broker-style export with aliased headers, `$`-formatted numbers, a DRIP row, a dividend row (skipped with a reason), a USD trade with FX, and a superficial-loss scenario. Ask your assistant to clean it with `normalize_broker_csv` and run `calculate_acb` on the result.
+Want something to try immediately? [`examples/sample_trades.csv`](https://github.com/haiiibin/acb-tax-mcp/blob/main/examples/sample_trades.csv) is a ready-made broker-style export with aliased headers, `$`-formatted numbers, a DRIP row, a dividend row (skipped with a reason), a USD trade with FX, and a superficial-loss scenario. Ask your assistant to clean it with `normalize_broker_csv` and run `calculate_acb` on the result.
 
 ---
 
@@ -177,4 +179,4 @@ uv run pytest
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](https://github.com/haiiibin/acb-tax-mcp/blob/main/LICENSE).
